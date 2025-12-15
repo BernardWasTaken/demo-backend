@@ -20,4 +20,4 @@ After setup to inside main folder and run:
 - On mac:
 ```./mvnw spring-boot:run```
 - On windows:
-```mvn.cmd spring-boot:run```
+```mvnw.cmd spring-boot:run```
